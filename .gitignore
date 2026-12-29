@@ -1,0 +1,8 @@
+.trellis/workspace/*/
+.env
+.env.*
+!.env.example
+.local/
+.venv/
+__pycache__/
+*.log
